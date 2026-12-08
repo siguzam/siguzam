@@ -4,6 +4,12 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=28&duration=3000&pause=800&color=F6B335&center=true&vCenter=true&width=700&height=60&lines=%E2%9A%A1+AI+BUILDER+%E2%9A%A1;%F0%9F%8F%86+MAKE.FUN+BOUNTY+HUNTER+%F0%9F%8F%86;%F0%9F%A4%96+200%2B+AI+SKILLS+%F0%9F%A4%96;%F0%9F%92%BB+BUILDING+THE+FUTURE+%F0%9F%92%BB;%F0%9F%87%AE%F0%9F%87%A9+INDONESIA+%F0%9F%87%AE%F0%9F%87%A9)](https://git.io/typing-svg)
 
+<br/>
+
+<div align="center">
+  <img src="fishing.gif" width="480" />
+</div>
+
 ---
 
 ## WHO IS SIGUZAM?
@@ -35,8 +41,6 @@ const siguzam = {
 
 </td>
 <td width="45%" align="center">
-
-<img src="fishing.png" width="300" />
 
 > *"I don't like theory, I like results."*
 
