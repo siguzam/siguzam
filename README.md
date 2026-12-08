@@ -36,6 +36,8 @@ const siguzam = {
 </td>
 <td width="45%" align="center">
 
+<img src="fishing.png" width="300" />
+
 > *"I don't like theory, I like results."*
 
 <br/>
@@ -76,11 +78,12 @@ Work quietly, let results speak.
 
 ## 🏆 FEATURED BUILDS
 
-[![Token Radar](https://github-readme-stats.vercel.app/api/pin/?username=siguzam&repo=token-radar-01&theme=radical&hide_border=true&bg_color=0d1117&title_color=F6B335&text_color=c9d1d9&icon_color=F6B335)](https://github.com/siguzam/token-radar-01)
-[![EMBERLINE FPS](https://github-readme-stats.vercel.app/api/pin/?username=siguzam&repo=threejs-fps-02&theme=radical&hide_border=true&bg_color=0d1117&title_color=F6B335&text_color=c9d1d9&icon_color=F6B335)](https://github.com/siguzam/threejs-fps-02)
-
-[![Airdrop Scam Shield](https://github-readme-stats.vercel.app/api/pin/?username=siguzam&repo=airdrop-scam-shield&theme=radical&hide_border=true&bg_color=0d1117&title_color=F6B335&text_color=c9d1d9&icon_color=F6B335)](https://github.com/siguzam/airdrop-scam-shield)
-[![GitHub Core Clone](https://github-readme-stats.vercel.app/api/pin/?username=siguzam&repo=github-core-clone-01&theme=radical&hide_border=true&bg_color=0d1117&title_color=F6B335&text_color=c9d1d9&icon_color=F6B335)](https://github.com/siguzam/github-core-clone-01)
+| Build | Description |
+|---|---|
+| [🎯 Token Radar](https://github.com/siguzam/token-radar-01) | Comparables-priced pre-token board, 198 protocols — $1,325 bounty entry |
+| [🔫 EMBERLINE FPS](https://github.com/siguzam/threejs-fps-02) | Three.js tactical 5v5 FPS — $1,000 bounty entry |
+| [🛡️ Airdrop Scam Shield](https://github.com/siguzam/airdrop-scam-shield) | Hybrid AI risk checker for airdrop messages, links & BSC contracts |
+| [🐙 GitHub Core Clone](https://github.com/siguzam/github-core-clone-01) | A GitHub-compatible git forge — $500 bounty entry |
 
 ---
 
