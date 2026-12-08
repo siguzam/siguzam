@@ -8,10 +8,13 @@
 
 ## WHO IS SIGUZAM?
 
-| ```js
+<table align="center" border="0">
+<tr>
+<td width="55%">
+
+```js
 const siguzam = {
   // ─── IDENTITY ──────────────────────
-  name:     "Siguza Maullana",
   username: "siguzam",
   location: "Indonesia 🇮🇩",
 
@@ -28,10 +31,20 @@ const siguzam = {
   // ─── OPEN TO ───────────────────────
   openTo: ["freelance gigs", "bounty collabs", "wild ideas"],
 };
-``` | > *"I don't like theory, I like results."*
-> <br>[![GitHub followers](https://img.shields.io/github/followers/siguzam?label=Followers&style=for-the-badge&color=F6B335&labelColor=0d1117&logo=github)](https://github.com/siguzam?tab=followers) |
+```
 
-| --- | --- |
+</td>
+<td width="45%" align="center">
+
+> *"I don't like theory, I like results."*
+
+<br/>
+
+[![GitHub followers](https://img.shields.io/github/followers/siguzam?label=Followers&style=for-the-badge&color=F6B335&labelColor=0d1117&logo=github)](https://github.com/siguzam?tab=followers)
+
+</td>
+</tr>
+</table>
 
 ---
 
