@@ -50,12 +50,12 @@ const siguzam = {
 
 ## GITHUB STATS
 
-![Stats](https://github-readme-stats.vercel.app/api?username=siguzam&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=F6B335&icon_color=F6B335&text_color=c9d1d9&ring_color=F6B335&count_private=true)
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=siguzam&theme=radical)
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=siguzam&theme=radical&hide_border=true&background=0d1117&ring=F6B335&fire=F6B335&currStreakLabel=F6B335&sideLabels=c9d1d9&dates=888)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=siguzam&layout=donut&theme=radical&hide_border=true&bg_color=0d1117&title_color=F6B335&text_color=c9d1d9&langs_count=8&cache_seconds=1800)
+![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=siguzam&theme=radical)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=siguzam&bg_color=0d1117&color=F6B335&line=F6B335&point=ffffff&area=true&hide_border=true)
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=siguzam&theme=radical)
 
 ---
 
